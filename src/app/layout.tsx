@@ -6,7 +6,7 @@ import { Footer } from "@/components/Footer";
 import { SITE_CONFIG } from "@/lib/config";
 
 export const metadata: Metadata = {
-  title: `${SITE_CONFIG.name} — ${SITE_CONFIG.role} | Apple OS 26 Portfolio`,
+  title: `${SITE_CONFIG.name} - Video Editor Portfolio`,
   description: SITE_CONFIG.subtitle,
 };
 

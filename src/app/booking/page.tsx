@@ -112,7 +112,7 @@ export default function BookingPage() {
       <div className="text-center max-w-3xl mx-auto mb-12 space-y-3">
         <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full liquid-glass text-xs font-semibold text-apple-blue dark:text-sky-400">
           <Sparkles className="w-3.5 h-3.5" />
-          <span>Apple OS 26 Smart Scheduling • Đặt lịch trực tuyến</span>
+          <span>Smart Scheduling • Đặt lịch trực tuyến</span>
         </div>
         <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-apple-text dark:text-white">
           Đặt Lịch Họp Brief & Sản Xuất

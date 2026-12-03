@@ -26,7 +26,7 @@ export function Footer() {
             {/* Left Identity */}
             <div className="lg:col-span-5 space-y-3">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-apple-blue/10 text-apple-blue dark:text-sky-400 text-xs font-semibold tracking-wide uppercase">
-                <span>Apple OS 26 Spatial Portfolio</span>
+                <span>Video Editor Portfolio</span>
               </div>
               <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-apple-text dark:text-white">
                 {SITE_CONFIG.name}
@@ -99,7 +99,7 @@ export function Footer() {
           <div className="mt-8 pt-6 border-t border-black/5 dark:border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-apple-gray dark:text-zinc-400">
             <div className="flex items-center gap-2">
               <span>© {new Date().getFullYear()} {SITE_CONFIG.name}.</span>
-              <span>Thiết kế theo ngôn ngữ Apple visionOS 26 Liquid Glass.</span>
+              <span>Video Editor & Post-Production Portfolio.</span>
             </div>
             <div className="flex items-center gap-5">
               <Link

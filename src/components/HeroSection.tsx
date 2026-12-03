@@ -82,7 +82,7 @@ export function HeroSection() {
           className="liquid-glass rounded-full px-4 py-1.5 mb-8 inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-apple-text/80 dark:text-zinc-200"
         >
           <Sparkles className="w-3.5 h-3.5 text-apple-blue" />
-          <span>Apple OS 26 Liquid Glass • Video Editor & D.O.P Portfolio</span>
+          <span>Video Editor</span>
         </motion.div>
 
         {/* CENTER PIECE: Cutout Portrait + Orbiting 3D Floating Glass Software Badges */}
