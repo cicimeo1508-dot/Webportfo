@@ -16,6 +16,7 @@ export const INITIAL_CLIENT_LINKS: ClientShareLink[] = [
     welcomeMessage:
       "Chào anh/chị, đây là danh sách các dự án video Ẩm thực, Nhà hàng & Rooftop Dining do Gia Huy trực tiếp đảm nhận quay dựng và chỉnh màu. Mời anh/chị bấm vào từng dự án để xem bản Master chất lượng cao và các phân cảnh Highlight.",
     projectIds: [
+      "proj-texas-round-house-chi-jolie",
       "proj-cccp-nha-hang-anh-long",
       "proj-vuon-mong-mo-anh-thien",
       "proj-nanimo-restaurant-chi-kim-anh",
@@ -48,6 +49,7 @@ export const INITIAL_CLIENT_LINKS: ClientShareLink[] = [
     welcomeMessage:
       "Tuyển tập các video xây dựng thương hiệu chuyên gia (Talking Head Motion UI), TVC Trang sức Macro 4K và chuỗi video Thẩm mỹ viện / Bác sĩ giúp tối ưu tỷ lệ giữ chân khách hàng.",
     projectIds: [
+      "proj-talking-head-bs-vi-anh",
       "proj-brief-peter",
       "proj-aquamen-care-center-anh-duong",
       "proj-shop-sp-anh-tien",

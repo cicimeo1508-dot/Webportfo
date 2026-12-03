@@ -1,5 +1,67 @@
 [
   {
+    "id": "proj-texas-round-house-chi-jolie",
+    "title": "Texas Roadhouse Vietnam (Landmark 81) — Grand Opening Steakhouse Reel",
+    "client": "Chị Jolie (Texas Roadhouse)",
+    "year": "2026",
+    "category": "Ẩm Thực & Lifestyle",
+    "aspectRatio": "9:16",
+    "featured": false,
+    "description": "Video quảng bá ẩm thực Steakhouse 9:16 cho sự kiện ra mắt Texas Roadhouse tại B1-39 Landmark 81 (SOL Sense of Life) của Chị Jolie. Dựng nhịp cắt cận cảnh ẩm thực đầy sức sống từ khâu cắt thịt bò tươi, tẩm ướp gia vị đặc trưng, nướng trên vỉ lửa lớn cháy cạnh đến outro nhận diện thương hiệu ấn tượng.",
+    "thumbnailUrl": "/uploads/port-stills/texas-round-house-chi-jolie/frame-5.jpg",
+    "videoUrl": "/uploads/web-videos/texas-round-house-chi-jolie.mp4",
+    "gallery": [
+      "/uploads/port-stills/texas-round-house-chi-jolie/frame-5.jpg",
+      "/uploads/port-stills/texas-round-house-chi-jolie/frame-6.jpg",
+      "/uploads/port-stills/texas-round-house-chi-jolie/frame-3.jpg",
+      "/uploads/port-stills/texas-round-house-chi-jolie/frame-4.jpg",
+      "/uploads/port-stills/texas-round-house-chi-jolie/frame-1.jpg",
+      "/uploads/port-stills/texas-round-house-chi-jolie/frame-2.jpg"
+    ],
+    "deliverables": [
+      "9:16 Steakhouse Commercial",
+      "Dynamic Food Typography",
+      "Warm Grill Color Grade"
+    ],
+    "softwareUsed": [
+      "Pr",
+      "Ae",
+      "Dv"
+    ],
+    "createdAt": "2026-12-03T11:23:37.000Z"
+  },
+  {
+    "id": "proj-talking-head-bs-vi-anh",
+    "title": "Bác Sĩ Vi Anh — Talking Head Y Khoa & Motion UI Kính Mờ",
+    "client": "BS Vi Anh",
+    "year": "2026",
+    "category": "Thẩm Mỹ & Healthcare",
+    "aspectRatio": "9:16",
+    "featured": false,
+    "description": "Video Talking Head y khoa thẩm mỹ da (9:16) cho Bác sĩ Vi Anh chia sẻ về cơ chế giảm thâm nám, tăng sinh Collagen và phục hồi sau Laser cắt đáy sẹo. Kết hợp hệ thống thẻ đồ họa kính mờ Optical Frosted Green Glass (Trim Paths, sơ đồ Node, FigJam Avatar Cursor) và hiệu ứng chữ nhấn ánh kim quét sáng.",
+    "thumbnailUrl": "/uploads/port-stills/talking-head-bs-vi-anh/frame-4.jpg",
+    "videoUrl": "/uploads/web-videos/talking-head-bs-vi-anh.mp4",
+    "gallery": [
+      "/uploads/port-stills/talking-head-bs-vi-anh/frame-4.jpg",
+      "/uploads/port-stills/talking-head-bs-vi-anh/frame-6.jpg",
+      "/uploads/port-stills/talking-head-bs-vi-anh/frame-3.jpg",
+      "/uploads/port-stills/talking-head-bs-vi-anh/frame-5.jpg",
+      "/uploads/port-stills/talking-head-bs-vi-anh/frame-2.jpg",
+      "/uploads/port-stills/talking-head-bs-vi-anh/frame-1.jpg"
+    ],
+    "deliverables": [
+      "9:16 Medical Talking Head",
+      "Frosted Glass UI Motion",
+      "Multi-Layer SFX & Light Sweep"
+    ],
+    "softwareUsed": [
+      "Pr",
+      "Ae",
+      "Dv"
+    ],
+    "createdAt": "2026-12-02T17:11:36.000Z"
+  },
+  {
     "id": "proj-cccp-nha-hang-anh-long",
     "title": "Nhà Hàng Nga CCCP — Tinh Hoa Ẩm Thực Nga Giữa Lòng Sài Gòn",
     "client": "Anh Long (CCCP Nhà Hàng)",

@@ -1,0 +1,28 @@
+{
+  "watchFolder": "I:\\PORT\\THEM",
+  "lastUpdated": "2026-12-03T19:00:00+07:00",
+  "totalProjects": 21,
+  "processedVideos": [
+    { "fileName": "TEXAS ROUND HOUSE - CHỊ JOLIE.mp4", "folder": "I:\\PORT\\THEM", "projectId": "proj-texas-round-house-chi-jolie", "webVideo": "/uploads/web-videos/texas-round-house-chi-jolie.mp4" },
+    { "fileName": "TALKING HEAD - BS VI ANH.mp4", "folder": "I:\\PORT\\THEM", "projectId": "proj-talking-head-bs-vi-anh", "webVideo": "/uploads/web-videos/talking-head-bs-vi-anh.mp4" },
+    { "fileName": "CCCP Nhà hàng - Anh Long.mp4", "folder": "I:\\PORT\\THEM", "projectId": "proj-cccp-nha-hang-anh-long", "webVideo": "/uploads/web-videos/cccp-nha-hang-anh-long.mp4" },
+    { "fileName": "AQUAMEN CARE CENTER - ANH DƯƠNG.mp4", "folder": "I:\\PORT\\THEM", "projectId": "proj-aquamen-care-center-anh-duong", "webVideo": "/uploads/web-videos/aquamen-care-center-anh-duong.mp4" },
+    { "fileName": "BRIEF - PETER.mp4", "folder": "I:\\PORT\\THEM", "projectId": "proj-brief-peter", "webVideo": "/uploads/web-videos/brief-peter.mp4" },
+    { "fileName": "SU TICH CAY NEU FILM - Anh THIỆN.mp4", "folder": "I:\\PORT\\THEM", "projectId": "proj-su-tich-cay-neu-film-anh-thien", "webVideo": "/uploads/web-videos/su-tich-cay-neu-film-anh-thien.mp4" },
+    { "fileName": "SHOP SP - ANH TIẾN.mp4", "folder": "I:\\PORT\\THEM", "projectId": "proj-shop-sp-anh-tien", "webVideo": "/uploads/web-videos/shop-sp-anh-tien.mp4" },
+    { "fileName": "Vườn mộng mơ - Anh Thiện.mp4", "folder": "I:\\PORT\\THEM", "projectId": "proj-vuon-mong-mo-anh-thien", "webVideo": "/uploads/web-videos/vuon-mong-mo-anh-thien.mp4" },
+    { "fileName": "Nanimo Restaurant - Chị Kim Anh.mp4", "folder": "I:\\PORT\\THEM", "projectId": "proj-nanimo-restaurant-chi-kim-anh", "webVideo": "/uploads/web-videos/nanimo-restaurant-chi-kim-anh.mp4" },
+    { "fileName": "France Restaurant - Jason.mp4", "folder": "I:\\PORT\\THEM", "projectId": "proj-france-restaurant-jason", "webVideo": "/uploads/web-videos/france-restaurant-jason.mp4" },
+    { "fileName": "MEXO - ANH Trọng.mp4", "folder": "I:\\PORT", "projectId": "proj-mexo-anh-trong", "webVideo": "/uploads/web-videos/mexo-anh-trong.mp4" },
+    { "fileName": "94Farm - Anh Duy.mp4", "folder": "I:\\PORT", "projectId": "proj-94farm-anh-duy", "webVideo": "/uploads/web-videos/94farm-anh-duy.mp4" },
+    { "fileName": "VISUAL LED -ADM.mp4", "folder": "I:\\PORT", "projectId": "proj-visual-led-adm", "webVideo": "/uploads/web-videos/visual-led-adm.mp4" },
+    { "fileName": "KTT- BẠC.mp4", "folder": "I:\\PORT", "projectId": "proj-ktt-bac", "webVideo": "/uploads/web-videos/ktt-bac.mp4" },
+    { "fileName": "HLW PARTY - ADM.mp4", "folder": "I:\\PORT", "projectId": "proj-hlw-party-adm", "webVideo": "/uploads/web-videos/hlw-party-adm.mp4" },
+    { "fileName": "CỬU HỶ - CHỊ NHƯ.mp4", "folder": "I:\\PORT", "projectId": "proj-cuu-hy-chi-nhu", "webVideo": "/uploads/web-videos/cuu-hy-chi-nhu.mp4" },
+    { "fileName": "BOHO - RESTAURANT.mp4", "folder": "I:\\PORT", "projectId": "proj-boho-restaurant", "webVideo": "/uploads/web-videos/boho-restaurant.mp4" },
+    { "fileName": "QUICK FISH - ANH HUY.mp4", "folder": "I:\\PORT", "projectId": "proj-quick-fish-anh-huy", "webVideo": "/uploads/web-videos/quick-fish-anh-huy.mp4" },
+    { "fileName": "TMV - THANH HƯƠNG.mp4", "folder": "I:\\PORT", "projectId": "proj-tmv-thanh-huong", "webVideo": "/uploads/web-videos/tmv-thanh-huong.mp4" },
+    { "fileName": "BAR THE BLACK - ANH DƯƠNG.mp4", "folder": "I:\\PORT", "projectId": "proj-bar-the-black-anh-duong", "webVideo": "/uploads/web-videos/bar-the-black-anh-duong.mp4" },
+    { "fileName": "15.9_BS_LAN.mp4", "folder": "public\\uploads", "projectId": "proj-bs-hoang-lan", "webVideo": "/uploads/web-videos/bs-hoang-lan.mp4" }
+  ]
+}
